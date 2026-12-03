@@ -1,0 +1,11 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+
+# Debug files
+*.pdb
+*.ilk
+
+# IDE files
+.vscode/
