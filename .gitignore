@@ -64,3 +64,8 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Operating System compiled executables
+Operating_System/mc
+Operating_System/pc
+Operating_System/pw
